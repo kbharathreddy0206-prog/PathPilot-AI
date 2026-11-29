@@ -9,6 +9,11 @@ Watch the PathPilot AI website demo to see its features, workflow, and how stude
 
 [▶️ Watch the Demo Video](https://drive.google.com/file/d/13MM9giMnLFbGmeApRCTkcJ64fkcVQFlQ/view?usp=drive_link)
 
+## 🌐 Live Website
+
+Visit the PathPilot AI website and explore its features.
+
+[🚀 Open PathPilot AI](https://classy-entremet-eb994a.netlify.app/)
 > **An AI-powered personalized career development platform that helps college students discover tech careers, identify skill gaps, and follow time-personalized learning roadmaps.**🚀 PathPilot AI
 Your Career. Your Skills. Your Roadmap.
 An AI-powered personalised career discovery and learning roadmap platform that helps students identify their career goals, understand their skill gaps, and follow a structured learning journey.
