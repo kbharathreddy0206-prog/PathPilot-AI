@@ -1,4 +1,9 @@
-🚀 PathPilot AI
+![React](https://img.shields.io/badge/React-18.x-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.x-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-Auth_%26_Firestore-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Gemini AI](https://img.shields.io/badge/Google_Gemini-AI_Engine-4285F4?style=for-the-badge&logo=google&logoColor=white)
+
+> **An AI-powered personalized career development platform that helps college students discover tech careers, identify skill gaps, and follow time-personalized learning roadmaps.**🚀 PathPilot AI
 Your Career. Your Skills. Your Roadmap.
 An AI-powered personalised career discovery and learning roadmap platform that helps students identify their career goals, understand their skill gaps, and follow a structured learning journey.
 <p align="center">
