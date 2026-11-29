@@ -17,10 +17,6 @@ Visit the PathPilot AI website and explore its features.
 > **An AI-powered personalized career development platform that helps college students discover tech careers, identify skill gaps, and follow time-personalized learning roadmaps.**🚀 PathPilot AI
 Your Career. Your Skills. Your Roadmap.
 An AI-powered personalised career discovery and learning roadmap platform that helps students identify their career goals, understand their skill gaps, and follow a structured learning journey.
-<p align="center">
-  <a href="https://classy-entremet-eb994a.netlify.app/">
-    <strong>🌐 Live Demo</strong>
-  </a>
 </p>📌 1. Project Overview
 Students often struggle to decide what career to pursue, which skills to learn, where to start, and how to prepare for their future.
 
