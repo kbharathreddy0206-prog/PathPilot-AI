@@ -1,0 +1,6 @@
+{
+  "name": "PathPilot AI",
+  "description": "AI-powered student career development, interactive 40-track roadmaps, skill quizzes, personalized study planner, installation guides, and AI career mentor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

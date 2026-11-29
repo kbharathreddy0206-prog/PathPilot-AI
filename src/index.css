@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Markdown styling for AI Career Mentor responses */
+.ai-markdown h1,
+.ai-markdown h2,
+.ai-markdown h3 {
+  font-weight: 700;
+  color: #1e1e1e;
+  margin-top: 1rem;
+  margin-bottom: 0.45rem;
+  line-height: 1.3;
+}
+.ai-markdown h1 { font-size: 1.15rem; }
+.ai-markdown h2 { font-size: 1.05rem; }
+.ai-markdown h3 { font-size: 0.95rem; }
+.ai-markdown p {
+  margin-bottom: 0.65rem;
+  line-height: 1.65;
+}
+.ai-markdown p:last-child {
+  margin-bottom: 0;
+}
+.ai-markdown ul,
+.ai-markdown ol {
+  margin: 0.45rem 0 0.75rem 1.25rem;
+  padding-left: 0.25rem;
+}
+.ai-markdown ul {
+  list-style-type: disc;
+}
+.ai-markdown ol {
+  list-style-type: decimal;
+}
+.ai-markdown li {
+  margin-bottom: 0.3rem;
+  line-height: 1.55;
+}
+.ai-markdown code {
+  font-family: var(--font-mono);
+  font-size: 0.82em;
+  background-color: #eceae3;
+  color: #1e1e1e;
+  padding: 0.12rem 0.35rem;
+  border-radius: 0.35rem;
+}
+.ai-markdown pre {
+  background-color: #1e1e1e;
+  color: #f8f7f4;
+  padding: 0.9rem 1rem;
+  border-radius: 0.75rem;
+  overflow-x: auto;
+  margin: 0.75rem 0;
+}
+.ai-markdown pre code {
+  background-color: transparent;
+  color: #f8f7f4;
+  padding: 0;
+  font-size: 0.82rem;
+  line-height: 1.55;
+}
+.ai-markdown table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.75rem 0;
+  font-size: 0.82rem;
+}
+.ai-markdown th,
+.ai-markdown td {
+  border: 1px solid #e5e2d9;
+  padding: 0.45rem 0.65rem;
+  text-align: left;
+}
+.ai-markdown th {
+  background-color: #f1efe8;
+  font-weight: 700;
+}
+.ai-markdown blockquote {
+  border-left: 2px solid #d97706;
+  padding-left: 0.75rem;
+  color: #525252;
+  margin: 0.6rem 0;
+}
+.ai-markdown a {
+  color: #b45309;
+  text-decoration: underline;
+}
